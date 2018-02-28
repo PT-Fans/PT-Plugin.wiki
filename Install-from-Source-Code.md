@@ -1,6 +1,6 @@
 # 从源码加载
 1. 下载源码
-	* 如果电脑上已经安装和 `Git` ，则直接 `Clone` 本仓库；
+	* 如果电脑上已经安装了 `Git` ，则直接 `Clone` 本仓库；
 	```
 	git clone https://github.com/ronggang/PT-Plugin.git
 	```
