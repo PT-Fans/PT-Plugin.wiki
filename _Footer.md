@@ -1,0 +1,1 @@
+[Wiki首页](https://github.com/ronggang/PT-Plugin/wiki) - [默认配置](https://raw.githubusercontent.com/ronggang/PT-Plugin/master/resource/default.json)

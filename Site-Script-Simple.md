@@ -1,10 +1,10 @@
 # 站点脚本样例
-
+**注：所有自定义的脚本，最终将通过 `JavaScript` 的 `eval` 方法调用执行；**
 ## 获取搜索结果脚本
 该脚本会在搜索种子时执行，主要用于分析及获取下载链接；可用变量及方法说明：
 * `result`: 表示已获取的搜索结果，有可能是XML、HTML或JSON，根据搜索页面返回的值决定；
 * `site`: 当前站点地址；
-* `system`: PT助手核心功能对象；
+* `system`: 当前搜索页面的处理对象；
 * `system.getSite`: 获取当前站点信息；
 * `system.addSearchResult`: 将结果添加至显示列表，接受一个数组；
 
@@ -51,4 +51,28 @@ $.each(items, function(index, item) {
 });
 
 system.addSearchResult(datas);
+```
+
+### 关于站点设置中的 `脚本1,2,3`
+* 脚本1：用于获取种子列表页面所有种子下载链接，需要返回一个数组；`NexusPHP` 的默认执行：
+```js
+var torrents = jQuery("a[href*='download']").toArray();
+var urls = jQuery.map(torrents, function(n) {
+	return system.site.host + jQuery(n).attr("href") + "&passkey=" + system.site.passkey;
+});
+return urls;
+```
+* 脚本2：用于获取种子详情页面当前种子下载链接，需要返回一个地址；`NexusPHP` 的默认执行：
+```js
+address = tab.url.substr(0, _indexOf) + item.site + "/download.php?id=" + tab.url.getQueryString("id") + "&passkey=" + item.passkey;
+system.execSendUrlToClient(address, folder, tab);
+```
+* 脚本3：用于获取种子列表页面拖放种子链接时，获取下载链接，需要返回一个地址；`NexusPHP` 的默认执行：
+```js
+id = url.getQueryString("id");
+if (id) {
+	if (system.site && system.config.droptosend) {
+		url = system.site.host + "download.php?id=" + id + "&passkey=" + system.site.passkey;
+	}
+}
 ```
