@@ -5,9 +5,11 @@
 默认自动发送种子链接的服务器，如：Transmission，需要先配置 `下载服务器`
 
 ## 插件图标显示页面
-该规则确定在哪些页面中显示PT助手的浮动图标；如：`/torrents.php` 表示所有 `torrents.php` 页面都会出现PT助手的图标；
+* 该规则确定在哪些页面中显示PT助手的浮动图标：![图标](images/icon.png)
+* 如填写：`/torrents.php` 表示所有 `torrents.php` 页面都会出现PT助手的图标；
+* 点击该图标可以展开其他功能按钮：
 
-![](images/control-icons.png)
+	![图标点击展开](images/control-icons.png)
 
 ## 启用拖放链接到插件图标时，直接发送链接到下载服务器
 启用该选项后，拖放指定的种子链接到浮动图标时，可自动发送下载链接至下载服务器；

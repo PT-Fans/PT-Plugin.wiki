@@ -1,1 +1,1 @@
-[Wiki首页](https://github.com/ronggang/PT-Plugin/wiki) - [默认配置](https://raw.githubusercontent.com/ronggang/PT-Plugin/master/resource/default.json)
+<font style='color:#ff6666;'>更新前注意备份!</font> - [Wiki首页](https://github.com/ronggang/PT-Plugin/wiki) - [默认配置](https://raw.githubusercontent.com/ronggang/PT-Plugin/master/resource/default.json)

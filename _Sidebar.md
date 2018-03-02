@@ -3,13 +3,16 @@
 * [从安装包安装](https://github.com/ronggang/PT-Plugin/wiki/Install-from-crx)
 * [从源码加载](https://github.com/ronggang/PT-Plugin/wiki/Install-from-Source-Code)
 
-## 开始使用
+## 使用之前
 * [导入默认配置](https://github.com/ronggang/PT-Plugin/wiki/Config-backup-restore)
 * [常规配置](https://github.com/ronggang/PT-Plugin/wiki/Config-base)
 * [设置页面规则](https://github.com/ronggang/PT-Plugin/wiki/Config-page-rules)
 * [设置站点类型](https://github.com/ronggang/PT-Plugin/wiki/Config-site-type)
 * [设置站点](https://github.com/ronggang/PT-Plugin/wiki/Config-site)
 * [下载服务器设置](https://github.com/ronggang/PT-Plugin/wiki/Config-download-service)
+
+## 开始使用
+* [如何一键推送](https://github.com/ronggang/PT-Plugin/wiki/How-to-send-torrent)
 * [如何搜索](https://github.com/ronggang/PT-Plugin/wiki/How-to-search)
 
 ## 其他

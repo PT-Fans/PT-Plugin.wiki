@@ -1,6 +1,12 @@
 # 站点类型设置
-![](images/config-site-type.png)
+## 什么是站点类型
+站点类型主要用于将不同架构的PT站分类，目前国内PT站除个别以外，大部份均为 `NexusPHP` 架构，所以通常情况下，默认配置中的内容即可使用。
 
+## 如何确定站点类型
+通常会在网站的最下方显示，如：![Powered by NexusPHP](images/Powered-by-NexusPHP.png)
+
+# 各字段填写说明
+![站点类型设置](images/config-site-type.png)
 ## 名称
 这个随意，好记即可；
 
