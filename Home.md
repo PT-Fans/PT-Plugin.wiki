@@ -26,4 +26,4 @@ PT助手，为Google Chrome浏览器插件（Google Extensions），主要用于
 
 如果您觉得PT助手对您有所帮助，也可以打赏一下作者喝杯咖啡，哦不，喝瓶农夫山泉，还有点甜。
 
-![支付宝](images/alipay.png)
+![打赏](images/pay.png)
