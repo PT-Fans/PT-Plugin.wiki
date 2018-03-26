@@ -64,8 +64,9 @@ return urls;
 ```
 * 脚本2：用于获取种子详情页面当前种子下载链接，需要返回一个地址；`NexusPHP` 的默认执行：
 ```js
-address = tab.url.substr(0, _indexOf) + item.site + "/download.php?id=" + tab.url.getQueryString("id") + "&passkey=" + item.passkey;
-system.execSendUrlToClient(address, folder, tab);
+// 如果当前页面地址为：https://abc.com/details.php?id=1234
+// 以下语句获取结果为：https://abc.com/download.php?id=1234&passkey=定义好的值
+tab.url.substr(0, _indexOf) + item.site + "/download.php?id=" + tab.url.getQueryString("id") + "&passkey=" + item.passkey;
 ```
 * 脚本3：用于获取种子列表页面拖放种子链接时，获取下载链接，需要返回一个地址；`NexusPHP` 的默认执行：
 ```js
